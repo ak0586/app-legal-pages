@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy - BhuMitra: Land Measurement App</title>
-    <meta name="description" content="Official Privacy Policy and Data Protection Notice for BhuMitra: Land Measurement and GPS Area Calculator, compliant with the Digital Personal Data Protection (DPDP) Act, 2023.">
+    <meta name="description" content="BhuMitra privacy choices for location, team surveys, tutorials and Google Play purchases.">
     <style>
         :root {
             --primary: #2e7d32;
@@ -205,6 +205,7 @@
             .grid-2 { grid-template-columns: 1fr; }
             h1 { font-size: 1.7em; }
         }
+        .content-lang { overflow-wrap: anywhere; } .content-lang li { margin-bottom: .6rem; }
     </style>
 </head>
 <body>
@@ -216,312 +217,52 @@
             <button class="lang-btn" onclick="switchLanguage('hi')">हिंदी (Hindi)</button>
         </div>
         <br>
-        <span class="badge">DPDP Act, 2023 Compliant</span>
+        <span class="badge">BhuMitra · Kyvronix Technologies</span>
         <h1 id="title">BhuMitra – Privacy Policy & Data Notice</h1>
-        <p class="meta-date" id="meta-date"><strong>Effective Date:</strong> October 2026 | <strong>Version:</strong> 2.2 (DPDP Act Aligned)</p>
+        <p class="meta-date" id="meta-date"><strong>Updated:</strong> 24 December 2026</p>
     </header>
 
     <!-- ==================== ENGLISH SECTION ==================== -->
-    <div id="content-en" class="content-lang">
-        <div class="highlight-box">
-            <strong>Legal Notice under Section 5 of the Digital Personal Data Protection Act, 2023:</strong><br>
-            This Privacy Policy explains how <strong>Kyvronix Technologies</strong> ("Data Fiduciary", "we", "us", or "our") processes, stores, protects, and disposes of personal data collected through the <strong>BhuMitra: Land Measurement & Area Calculator</strong> mobile application and related services.
-        </div>
-
-        <h2>1. Statutory Roles & Applicability</h2>
-        <p>In adherence to the provisions of the Digital Personal Data Protection (DPDP) Act, 2023 (Act No. 22 of 2023):</p>
-        <ul>
-            <li><strong>Data Fiduciary:</strong> Kyvronix Technologies, registered in India, determining the purpose and means of processing personal data.</li>
-            <li><strong>Data Principal:</strong> You, the natural person using BhuMitra to measure land, calculate plot dimensions, and manage agricultural or real estate records.</li>
-            <li><strong>Data Processors:</strong> Infrastructure partners (e.g., Google Firebase, Google Maps Platform, Razorpay) processing data strictly on our instructions under confidentiality agreements.</li>
-        </ul>
-
-        <h2>2. Categories of Personal Data Collected (Data Matrix)</h2>
-        <p>We believe in strict data minimization (Section 6). We collect only data strictly necessary for land measurement, unit conversion, account management, and survey report generation:</p>
-
-        <table>
-            <thead>
-                <tr>
-                    <th>Data Category</th>
-                    <th>Specific Data Elements</th>
-                    <th>Statutory Purpose</th>
-                    <th>Storage Mechanism</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td><strong>User Identity</strong></td>
-                    <td>Full Name, Email Address, Phone Number, Profile Photo (optional)</td>
-                    <td>Account authentication, customer support, and cloud survey sync across devices.</td>
-                    <td>Google Firebase Auth & encrypted cloud Firestore.</td>
-                </tr>
-                <tr>
-                    <td><strong>Geospatial & GPS Telemetry</strong></td>
-                    <td>Precise GPS coordinates (Latitude, Longitude), boundary vertices, elevation data, point markers</td>
-                    <td>Real-time perimeter walk measurement, polygon area calculation, and boundary map overlays.</td>
-                    <td>Local SQLite on device; optionally synced to private cloud database if signed in.</td>
-                </tr>
-                <tr>
-                    <td><strong>Survey & Plot Records</strong></td>
-                    <td>Plot Name, Calculated Area (Hectares, Acres, Bigha, Guntha, Sq. Yards, etc.), Perimeter, Crop/Soil notes</td>
-                    <td>Generating visual property maps, area calculation logs, and downloadable PDF survey reports.</td>
-                    <td>Stored locally on device (SharedPreferences / SQLite) & private user cloud database.</td>
-                </tr>
-                <tr>
-                    <td><strong>Device & App Diagnostics</strong></td>
-                    <td>Device model, Android OS version, approximate network location, crash logs</td>
-                    <td>Diagnostic stability, app performance tuning, and fraud prevention.</td>
-                    <td>Firebase Crashlytics & temporary diagnostic logs.</td>
-                </tr>
-                <tr>
-                    <td><strong>Transaction Telemetry</strong></td>
-                    <td>Razorpay Order ID, Payment Status, Subscription Plan tier</td>
-                    <td>Granting ad-free Pro survey features. <em>(Note: We never access, handle, or store card numbers, UPI PINs, or banking passwords).</em></td>
-                    <td>Razorpay PCI-DSS compliant secure infrastructure.</td>
-                </tr>
-            </tbody>
-        </table>
-
-        <h2>3. Lawful Basis for Processing (Section 4 & 6)</h2>
-        <p>We process your personal and geospatial data solely based on your <strong>explicit, informed, and unambiguous consent</strong>. When you launch BhuMitra and grant runtime permissions (Location, Storage), you authorize processing strictly for the specified purpose of land measurement and surveying. You may withdraw consent at any time through the in-app settings.</p>
-
-        <h2>4. Zero Sale of Data & Third-Party Processors</h2>
-        <div class="highlight-box">
-            <strong>Zero-Monetization Pledge:</strong> We NEVER sell, rent, or trade your personal data, GPS survey logs, or land records to advertisers, data brokers, or marketing entities.
-        </div>
-        <p>We engage only vetted service providers bound by strict confidentiality:</p>
-        <ul>
-            <li><strong>Google Firebase (Google LLC):</strong> Cloud authentication, database storage, and crash analytics. <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy</a></li>
-            <li><strong>Google Maps Platform (Google LLC):</strong> Map tiles, satellite overlays, and distance/polygon projection. <a href="https://policies.google.com/privacy" target="_blank">Google Maps Privacy</a></li>
-            <li><strong>Google AdMob (Google LLC):</strong> Displays banner/interstitial advertisements in the free tier. Users may opt out of personalized ads via device settings or upgrade to the Ad-Free Pro plan.</li>
-            <li><strong>Razorpay Software Private Limited:</strong> Regulated payment gateway for subscription processing. <a href="https://razorpay.com/privacy/" target="_blank">Razorpay Privacy</a></li>
-        </ul>
-
-        <h2>5. Children's Data Protection (Section 9 DPDP Act)</h2>
-        <p>In strict compliance with <strong>Section 9 of the DPDP Act, 2023</strong>:</p>
-        <ul>
-            <li>BhuMitra is designed for adult farmers, landowners, civil engineers, and survey professionals. We do not knowingly collect personal data from minors under 18 years of age.</li>
-            <li>We do not conduct behavioral monitoring, profiling, or targeted advertising directed at children.</li>
-            <li>If a parent or guardian discovers that a minor has submitted personal details, they may notify our Grievance Officer for immediate erasure.</li>
-        </ul>
-
-        <h2>6. Statutory Rights of the Data Principal (Sections 11–14)</h2>
-        <p>As a Data Principal under Indian law, you are entitled to exercise the following statutory rights:</p>
-        <ol>
-            <li><strong>Right to Access Information (Section 11):</strong> Request a summary of your personal data, survey records, and processing activities.</li>
-            <li><strong>Right to Correction & Erasure (Section 12):</strong> Rectify inaccurate survey notes, edit profile information, or request complete, permanent erasure of your account and plot data.</li>
-            <li><strong>Right of Grievance Redressal (Section 13):</strong> File a grievance regarding data privacy with our designated Grievance Officer and receive an acknowledgment within 48 hours.</li>
-            <li><strong>Right to Nominate (Section 14):</strong> Nominate an individual who, in the event of death or incapacity, shall exercise your rights as a Data Principal.</li>
-            <li><strong>Right to Withdraw Consent:</strong> Revoke permissions or withdraw processing consent at any time without penalty.</li>
-        </ol>
-
-        <h2>7. Data Retention & Permanent Erasure</h2>
-        <p>We retain your personal data only as long as your account remains active or as required by statutory regulations:</p>
-        <ul>
-            <li><strong>Self-Service Erasure:</strong> You can delete your account directly inside the app under <em>Profile &rarr; Delete Account</em>. This permanently deletes your identity, saved plots, and cloud telemetry.</li>
-            <li><strong>Partial Data Erasure:</strong> You can delete individual survey plots under <em>Saved Plots &rarr; Delete Plot</em>.</li>
-            <li><strong>Web Erasure Portal:</strong> Users who uninstalled the app or lost device access can initiate an erasure request via our dedicated <a href="../account-deletion/" class="btn-link">Account & Data Deletion Portal</a>.</li>
-        </ol>
-
-        <h2>8. Technical & Organizational Security Measures (Section 8(5))</h2>
-        <p>To prevent unauthorized access, alteration, or disclosure of your survey records, we implement industry-standard safeguards:</p>
-        <ul>
-            <li><strong>End-to-End Transport Security:</strong> All API communication between the app and cloud backend is encrypted via HTTPS/TLS 1.3.</li>
-            <li><strong>Encrypted Database Storage:</strong> Cloud Firestore stores records in encrypted format at rest (AES-256).</li>
-            <li><strong>Local Isolation:</strong> Plots saved offline remain in sandboxed application storage protected by Android's security sandbox.</li>
-        </ul>
-
-        <h2>9. Grievance Redressal Mechanism & Statutory Escalation</h2>
-        <p>In compliance with <strong>Section 8(9) and Section 13</strong> of the DPDP Act, 2023, Kyvronix Technologies has designated a formal Grievance Redressal Officer:</p>
-
-        <div class="officer-card">
-            <h3>Designated Grievance Redressal Officer</h3>
-            <p>For any inquiries, consent withdrawal, or statutory complaints under the DPDP Act, 2023, please reach out to:</p>
-            <div class="grid-2">
-                <div class="grid-item">
-                    <strong>Grievance Officer:</strong>
-                    <span>Ankit Raj</span>
-                </div>
-                <div class="grid-item">
-                    <strong>Organization:</strong>
-                    <span>Kyvronix Technologies</span>
-                </div>
-                <div class="grid-item">
-                    <strong>Email Address:</strong>
-                    <span><a href="mailto:grievance@kyvronix.com">grievance@kyvronix.com</a> / <a href="mailto:support@kyvronix.com">support@kyvronix.com</a></span>
-                </div>
-                <div class="grid-item">
-                    <strong>Support Helpline:</strong>
-                    <span>+91 8851587898</span>
-                </div>
-                <div class="grid-item" style="grid-column: span 2;">
-                    <strong>Physical Postal Address:</strong>
-                    <span>300, Band Abdulhaipur, Hasayan, Hathras, Uttar Pradesh, India - 204212</span>
-                </div>
-            </div>
-            <div style="margin-top: 14px; font-size: 0.9em; color: var(--text-secondary);">
-                <strong>Statutory Redressal Timelines:</strong>
-                <ul>
-                    <li>Acknowledgment of grievance: Within <strong>48 hours</strong>.</li>
-                    <li>Investigation and final disposal: Within <strong>30 calendar days</strong>.</li>
-                </ul>
-            </div>
-        </div>
-
-        <div class="warning-box">
-            <strong>Escalation to the Data Protection Board of India (DPBI):</strong><br>
-            Under <strong>Section 13(3) of the DPDP Act, 2023</strong>, if you are not satisfied with the resolution provided by our Grievance Officer or if a response is not provided within 30 days, you have the statutory right to escalate your complaint to the <strong>Data Protection Board of India (DPBI)</strong>.
-        </div>
-
-        <h2>10. Updates to This Policy</h2>
-        <p>We may periodically update this notice to reflect product improvements or statutory rules issued under the DPDP Act. Major changes will be communicated via in-app notifications. Continued usage of BhuMitra after the effective date constitutes acknowledgment of the updated policy.</p>
-    </div>
-
-    <!-- ==================== HINDI SECTION ==================== -->
-    <div id="content-hi" class="content-lang" style="display: none;">
-        <div class="highlight-box">
-            <strong>डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023 की धारा 5 के तहत वैधानिक सूचना:</strong><br>
-            यह गोपनीयता नीति बताती है कि <strong>Kyvronix Technologies</strong> ("डेटा फिड्यूशरी", "हम" या "हमारा") <strong>BhuMitra: Land Measurement & Area Calculator</strong> मोबाइल ऐप के माध्यम से व्यक्तिगत डेटा को कैसे एकत्र, संसाधित, सुरक्षित और समाप्त करता है।
-        </div>
-
-        <h2>1. वैधानिक भूमिकाएं और प्रयोज्यता</h2>
-        <p>डिजिटल व्यक्तिगत डेटा संरक्षण (DPDP) अधिनियम, 2023 (2023 का अधिनियम संख्या 22) के प्रावधानों के अनुसार:</p>
-        <ul>
-            <li><strong>डेटा फिड्यूशरी (Data Fiduciary):</strong> Kyvronix Technologies, जो डेटा प्रसंस्करण के उद्देश्य और साधनों को निर्धारित करती है।</li>
-            <li><strong>डेटा प्रिंसिपल (Data Principal):</strong> आप, जो भूमि नापने, क्षेत्रफल की गणना करने और कृषि/भूखंड रिकॉर्ड सुरक्षित रखने के लिए BhuMitra का उपयोग करते हैं।</li>
-            <li><strong>डेटा प्रोसेसर (Data Processor):</strong> तकनीकी भागीदार (Google Firebase, Google Maps Platform, Razorpay) जो केवल हमारे निर्देशों पर डेटा प्रोसेस करते हैं।</li>
-        </ul>
-
-        <h2>2. एकत्र किए जाने वाले व्यक्तिगत डेटा की श्रेणियां</h2>
-        <p>हम डेटा न्यूनतमकरण के सिद्धांत (धारा 6) का सख्ती से पालन करते हैं। केवल भूमि नापने, इकाई रूपांतरण, और खाता प्रबंधन के लिए आवश्यक डेटा ही लिया जाता है:</p>
-
-        <table>
-            <thead>
-                <tr>
-                    <th>डेटा श्रेणी</th>
-                    <th>डेटा घटक</th>
-                    <th>वैधानिक उद्देश्य</th>
-                    <th>स्टोरेज का माध्यम</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td><strong>उपयोगकर्ता पहचान</strong></td>
-                    <td>पूरा नाम, ईमेल आईडी, मोबाइल नंबर, प्रोफ़ाइल फोटो</td>
-                    <td>खाता सत्यापन, सहायता सेवा और क्लाउड सिंक।</td>
-                    <td>Google Firebase Auth और एन्क्रिप्टेड Firestore।</td>
-                </tr>
-                <tr>
-                    <td><strong>जियोस्spatial एवं GPS टेलीमेट्री</strong></td>
-                    <td>सटीक GPS निर्देशांक (अक्षांश, देशांतर), सीमा बिंदु, ऊंचाई डेटा</td>
-                    <td>चलकर खेत की सीमा नापना, बहुभुज क्षेत्रफल गणना और मानचित्र प्रदर्शन।</td>
-                    <td>डिवाइस पर लोकल SQLite; खाता लॉगिन होने पर निजी क्लाउड में सुरक्षित।</td>
-                </tr>
-                <tr>
-                    <td><strong>भूखंड एवं सर्वेक्षण रिकॉर्ड</strong></td>
-                    <td>खेत/प्लॉट का नाम, परिकलित क्षेत्रफल (हेक्टेयर, एकड़, बीघा, गुंठा आदि), परिमाप, फसल/मिट्टी विवरण</td>
-                    <td>नक्शा निर्माण, क्षेत्रफल गणना रिपोर्ट और पीडीएफ (PDF) सर्वेक्षण डाउनलोड।</td>
-                    <td>लोकल डिवाइस स्टोरेज और उपयोगकर्ता का निजी क्लाउड डेटाबेस।</td>
-                </tr>
-                <tr>
-                    <td><strong>डिवाइस एवं ऐप डायग्नोस्टिक्स</strong></td>
-                    <td>मोबाइल मॉडल, एंड्रॉइड OS वर्जन, नेटवर्क स्थिति, क्रैश लॉग</td>
-                    <td>ऐप की स्थिरता, बग सुधार और सुरक्षा सुरक्षा।</td>
-                    <td>Firebase Crashlytics और अस्थायी सिस्टम लॉग्स।</td>
-                </tr>
-                <tr>
-                    <td><strong>लेनदेन टेलीमेट्री</strong></td>
-                    <td>Razorpay ऑर्डर आईडी, भुगतान स्थिति, सदस्यता प्लान</td>
-                    <td>विज्ञापन-मुक्त प्रो फीचर्स सक्रिय करना। <em>(हम कभी भी आपका कार्ड नंबर, UPI पिन या बैंक पासवर्ड स्टोर या एक्सेस नहीं करते)।</em></td>
-                    <td>Razorpay PCI-DSS प्रमाणित सुरक्षित गेटवे।</td>
-                </tr>
-            </tbody>
-        </table>
-
-        <h2>3. डेटा प्रसंस्करण का कानूनी आधार (धारा 4 और 6)</h2>
-        <p>हम आपके डेटा को केवल आपकी <strong>स्पष्ट, सूचित और असंदिग्ध सहमति</strong> के आधार पर प्रोसेस करते हैं। जब आप BhuMitra में लोकेशन और स्टोरेज अनुमति देते हैं, तो वह केवल भूमि सर्वेक्षण और क्षेत्रफल मापने के लिए उपयोग होती है। आप किसी भी समय सहमति वापस ले सकते हैं।</p>
-
-        <h2>4. डेटा न बेचने की गारंटी एवं तृतीय-पक्ष प्रोसेसर</h2>
-        <div class="highlight-box">
-            <strong>शून्य मुद्रीकरण प्रतिज्ञा:</strong> हम आपके व्यक्तिगत डेटा, खेत के नक्शों या GPS सर्वेक्षण डेटा को कभी भी किसी विज्ञापनदाता, डेटा ब्रोकर या मार्केटिंग कंपनी को नहीं बेचते हैं।
-        </div>
-        <p>हम केवल प्रतिष्ठित और सुरक्षित तृतीय-पक्ष सेवाओं का उपयोग करते हैं:</p>
-        <ul>
-            <li><strong>Google Firebase:</strong> सुरक्षित क्लाउड प्रमाणीकरण, डेटाबेस स्टोरेज और क्रैश मॉनिटरिंग।</li>
-            <li><strong>Google Maps Platform:</strong> सैटेलाइट मैप टाइल्स, भू-भाग दृश्य और दूरी/क्षेत्रफल प्रोजेक्शन।</li>
-            <li><strong>Google AdMob:</strong> ऐप के निःशुल्क संस्करण में प्रासंगिक विज्ञापन। आप डिवाइस सेटिंग से निजीकृत विज्ञापनों को बंद कर सकते हैं।</li>
-            <li><strong>Razorpay:</strong> प्रो संस्करण की सदस्यता के लिए भारतीय रिजर्व बैंक द्वारा विनियमित सुरक्षित भुगतान गेटवे।</li>
-        </ul>
-
-        <h2>5. बच्चों के डेटा का संरक्षण (DPDP अधिनियम की धारा 9)</h2>
-        <p><strong>DPDP अधिनियम 2023 की धारा 9</strong> के तहत:</p>
-        <ul>
-            <li>BhuMitra वयस्कों, किसानों, भूमि मालिकों और सर्वेयरों के लिए है। हम 18 वर्ष से कम आयु के बच्चों का व्यक्तिगत डेटा नहीं मांगते।</li>
-            <li>हम बच्चों पर केंद्रित व्यवहार ट्रैकिंग, प्रोफाइलिंग या लक्षित विज्ञापन नहीं चलाते।</li>
-            <li>यदि अभिभावक को जानकारी मिलती है कि किसी अवयस्क ने विवरण दर्ज किया है, तो वे तुरंत हटाने के लिए शिकायत अधिकारी से संपर्क कर सकते हैं।</li>
-        </ul>
-
-        <h2>6. डेटा प्रिंसिपल के वैधानिक अधिकार (धारा 11–14)</h2>
-        <p>भारतीय कानून के तहत आपको निम्नलिखित अधिकार प्राप्त हैं:</p>
-        <ol>
-            <li><strong>डेटा तक पहुंच का अधिकार (धारा 11):</strong> अपने सहेजे गए भूखंडों, व्यक्तिगत विवरण और प्रसंस्करण इतिहास की जानकारी प्राप्त करना।</li>
-            <li><strong>सुधार और मिटाने का अधिकार (Right to Erasure - धारा 12):</strong> गलत विवरण सुधारना या अपने खाते और सर्वेक्षण डेटा को स्थायी रूप से मिटाना।</li>
-            <li><strong>शिकायत निवारण का अधिकार (धारा 13):</strong> गोपनीयता संबंधी किसी भी समस्या के लिए हमारे शिकायत अधिकारी से संपर्क करना (48 घंटों में पावती)।</li>
-            <li><strong>नामांकन का अधिकार (Right to Nominate - धारा 14):</strong> मृत्यु या अक्षमता की स्थिति में अपने डेटा अधिकारों का प्रयोग करने के लिए किसी प्रतिनिधि को नामित करना।</li>
-            <li><strong>सहमति वापस लेने का अधिकार:</strong> किसी भी समय ऐप परमिशन या डेटा सहमति वापस लेना।</li>
-        </ol>
-
-        <h2>7. डेटा प्रतिधारण और खाता हटाना</h2>
-        <p>हम आपका डेटा केवल तब तक रखते हैं जब तक आपका खाता सक्रिय है:</p>
-        <ul>
-            <li><strong>ऐप के भीतर से मिटाना:</strong> <em>प्रोफ़ाइल &rarr; खाता हटाएं (Delete Account)</em> पर जाकर आप अपने खाते, सहेजे गए खेतों और सभी क्लाउड डेटा को तुरंत हटा सकते हैं।</li>
-            <li><strong>अलग-अलग खेत हटाना:</strong> <em>सहेजे गए भूखंड &rarr; भूखंड हटाएं</em> से केवल विशिष्ट प्लॉट मिटाया जा सकता है।</li>
-            <li><strong>वेब डिलीशन पोर्टल:</strong> यदि आपने ऐप अनइंस्टॉल कर दिया है, तो हमारे <a href="../account-deletion/" class="btn-link">खाता एवं डेटा विलोपन पोर्टल</a> से सीधे अनुरोध भेज सकते हैं।</li>
-        </ul>
-
-        <h2>8. शिकायत निवारण अधिकारी एवं DPBI अपील</h2>
-        <p><strong>DPDP अधिनियम, 2023 की धारा 8(9) और धारा 13</strong> के अनुपालन में नियुक्त अधिकारी:</p>
-
-        <div class="officer-card">
-            <h3>नामित शिकायत निवारण अधिकारी (Grievance Redressal Officer)</h3>
-            <p>किसी भी गोपनीयता प्रश्न, सहमति वापसी या वैधानिक शिकायत के लिए संपर्क करें:</p>
-            <div class="grid-2">
-                <div class="grid-item">
-                    <strong>अधिकारी का नाम:</strong>
-                    <span>अंकित राज (Ankit Raj)</span>
-                </div>
-                <div class="grid-item">
-                    <strong>संस्था:</strong>
-                    <span>Kyvronix Technologies</span>
-                </div>
-                <div class="grid-item">
-                    <strong>ईमेल पता:</strong>
-                    <span><a href="mailto:grievance@kyvronix.com">grievance@kyvronix.com</a> / <a href="mailto:support@kyvronix.com">support@kyvronix.com</a></span>
-                </div>
-                <div class="grid-item">
-                    <strong>हेल्पलाइन नंबर:</strong>
-                    <span>+91 8851587898</span>
-                </div>
-                <div class="grid-item" style="grid-column: span 2;">
-                    <strong>कार्यालय का पता:</strong>
-                    <span>300, बंद अब्दुलहाईपुर, हसायन, हाथरस, उत्तर प्रदेश, भारत - 204212</span>
-                </div>
-            </div>
-            <div style="margin-top: 14px; font-size: 0.9em; color: var(--text-secondary);">
-                <strong>वैधानिक समाधान समय-सीमा:</strong>
-                <ul>
-                    <li>शिकायत की पावती (Acknowledgment): <strong>48 घंटे</strong> के भीतर।</li>
-                    <li>शिकायत का अंतिम निस्तारण: <strong>30 कार्य दिवसों</strong> के भीतर।</li>
-                </ul>
-            </div>
-        </div>
-
-        <div class="warning-box">
-            <strong>भारतीय डेटा संरक्षण बोर्ड (DPBI) में अपील:</strong><br>
-            <strong>DPDP अधिनियम 2023 की धारा 13(3)</strong> के अनुसार, यदि आप हमारे शिकायत अधिकारी के निर्णय से संतुष्ट नहीं हैं या 30 दिनों में समाधान नहीं मिलता है, तो आपको <strong>भारतीय डेटा संरक्षण बोर्ड (Data Protection Board of India - DPBI)</strong> में वैधानिक अपील दर्ज करने का पूर्ण अधिकार है।
-        </div>
-    </div>
-
+    <div id="content-en" class="content-lang" lang="en"><p>Kyvronix Technologies operates BhuMitra. This notice explains what happens when you sign in, measure land, invite teammates or use optional services.</p>
+<h2>Account and device data</h2>
+<p>We use your name, email, sign-in method, account ID, optional phone number and profile image to provide your account and support. Your profile can also include location, occupation, land use, preferred units, state, country, intended use and how you heard about the app. Authorized staff can review account and plot information for support and administration. Email sign-in uses a password hash. You can also use Google Sign-In. Our email service delivers verification and password reset messages. Camera or photo access lets you choose a profile image.</p>
+<p>Our server uses PostgreSQL for accounts and synced records. The app stores preferences, drafts, cached plots and pending changes on your device. Signing out may leave offline work on that device.</p>
+<h2>Location, maps and reports</h2>
+<p>Location permission lets the app use your position for mapping and GPS measurements. A plot can include a name, boundary coordinates, area, perimeter and date. Saved measurements can sync to your account. OpenStreetMap and Google map services may receive your IP address and requests identifying the map area you view.</p>
+<p>In a live survey, other room members can see participant names, positions, locked points and messages. Only share the room code with people you trust. Freeze fixes your survey point. Leave the room to stop participating. Someone else may save the survey or keep a copy of a message.</p>
+<p>Check a PDF before sharing it. A map or report may reveal a location. The apps and people you choose can keep their own copies.</p>
+<h2>Subscriptions, advertising and security</h2>
+<p>Google Play handles Android purchases. The app sends a product ID and purchase token to our server for verification with Google. We store plan, status, interval and expiry information. Administrators can also grant access. PRO status alone does not establish that a payment occurred. We do not ask for your card number or UPI PIN.</p>
+<p>Google Mobile Ads (AdMob) may process identifiers, IP address, device information and ad interactions when ads are shown. Google Play Integrity helps check app and device integrity. We use session credentials, operational logs and administrator activity records for authentication, troubleshooting and abuse prevention. We do not sell or rent personal information or survey records.</p>
+<h2>Tutorials, notifications and diagnostics</h2>
+<p>YouTube serves tutorial videos. Loading thumbnails or the player can send network and device information to Google. BhuMitra may store language, tutorial ID, playback position, completion, welcome prompt choices and viewing events including source screen, session ID, platform and error category. These help resume playback and improve tutorials.</p>
+<p>Firebase Cloud Messaging uses device tokens for notifications. We can record read status. Firebase Analytics and Crashlytics help us understand feature use and diagnose errors using app events, device identifiers, device details and crash reports. See <a href="https://policies.google.com/privacy">Google privacy</a>, <a href="https://firebase.google.com/support/privacy">Firebase privacy</a> and <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap privacy</a>.</p>
+<h2>Retention and your choices</h2>
+<p>Account records and synced measurements are kept to provide your account. Deleting an individual plot hides it from the active list and may leave a recovery record. Room state is temporary. Saved plots are separate. Account deletion removes the account and associated measurements from the main database. Some linked history, device caches, logs and backups can remain. See <a href="../account-deletion/">what deletion covers and how to request further removal</a>.</p>
+<p>Use device settings to change location, camera and notification permissions. Turning off a permission may limit the related feature. You can edit your profile or contact us to request access, correction, deletion, consent withdrawal, nomination or a review of a complaint. You may also contact the appropriate authority where applicable.</p>
+<p>BhuMitra is intended for adults. We do not knowingly collect children's information or target advertising to children. If a child provided information, a parent or guardian can ask us to remove it. Updates to this notice will appear here.</p><h2>Contact and complaints</h2>
+<p>For help, email <a href="mailto:support@kyvronix.com">support@kyvronix.com</a>. For a privacy complaint, contact Ankit Raj, Grievance Officer, Kyvronix Technologies, at <a href="mailto:grievance@kyvronix.com">grievance@kyvronix.com</a> or <a href="tel:+918851587898">+91 8851587898</a>.</p>
+<p>300, Band Abdulhaipur, Hasayan, Hathras, Uttar Pradesh, India 204212. We aim to acknowledge requests within 48 hours and resolve them within 30 days. We may need to verify account ownership.</p></div>
+<div id="content-hi" class="content-lang" lang="hi" style="display: none;"><p>Kyvronix Technologies भूमित्र का संचालन करती है। यहाँ बताया गया है कि खाता बनाने, ज़मीन मापने, टीम से जुड़ने और अन्य सुविधाओं का उपयोग करने पर आपके डेटा का क्या होता है।</p>
+<h2>खाता और डिवाइस</h2>
+<p>खाता चलाने और सहायता के लिए हम नाम, ईमेल, साइन-इन का तरीका, खाता आईडी, वैकल्पिक फ़ोन नंबर और प्रोफ़ाइल फ़ोटो का उपयोग करते हैं। प्रोफ़ाइल में स्थान, पेशा, भूमि का उपयोग, पसंदीदा इकाई, राज्य, देश, ऐप इस्तेमाल करने का उद्देश्य और ऐप की जानकारी कहाँ से मिली, यह भी शामिल हो सकता है। अधिकृत कर्मचारी सहायता और प्रशासन के लिए खाता और प्लॉट देख सकते हैं। ईमेल से बने खाते के लिए पासवर्ड का हैश रखा जाता है। आप Google से भी साइन इन कर सकते हैं। ईमेल सेवा सत्यापन और पासवर्ड रीसेट के संदेश भेजती है। कैमरे या गैलरी की अनुमति से आप प्रोफ़ाइल फ़ोटो चुन सकते हैं।</p>
+<p>खाते और सिंक किए हुए रिकॉर्ड सर्वर पर PostgreSQL में रहते हैं। सेटिंग्स, अधूरी माप, प्लॉट की स्थानीय प्रतियाँ और सिंक के लिए बचे बदलाव आपके फ़ोन पर रह सकते हैं। साइन आउट करने पर भी ऑफलाइन काम बचा रह सकता है।</p>
+<h2>लोकेशन, नक्शे और रिपोर्ट</h2>
+<p>लोकेशन की अनुमति मिलने पर ऐप नक्शे और GPS माप के लिए आपकी स्थिति का उपयोग करता है। प्लॉट के नाम, कोनों के निर्देशांक, क्षेत्रफल, परिमाप और तारीख को खाते से सिंक किया जा सकता है। OpenStreetMap और Google की नक्शा सेवाओं को आपका IP पता और नक्शे पर देखे जा रहे इलाके की जानकारी मिल सकती है।</p>
+<p>लाइव सर्वे में कमरे के सदस्य नाम, लोकेशन, लॉक किए गए बिंदु और संदेश देख सकते हैं। कोड केवल भरोसेमंद लोगों को दें। Freeze से माप का बिंदु तय होता है। भागीदारी रोकने के लिए कमरा छोड़ें। दूसरे सदस्य सर्वे या संदेश की प्रति रख सकते हैं।</p>
+<p>PDF भेजने से पहले उसे जाँचें। नक्शे और रिपोर्ट से स्थान का पता चल सकता है। चुने गए ऐप और प्राप्तकर्ता अपनी प्रतियाँ रख सकते हैं।</p>
+<h2>सदस्यता, विज्ञापन और सुरक्षा</h2>
+<p>Android पर खरीद Google Play के ज़रिए होती है। सत्यापन के लिए ऐप हमारे सर्वर को उत्पाद आईडी और खरीद टोकन भेजता है। हम Google से जाँच करते हैं और योजना, स्थिति, अवधि और समाप्ति की जानकारी रखते हैं। एडमिन भी PRO सुविधा दे सकता है। केवल PRO दिखने से भुगतान की पुष्टि नहीं होती। हम कार्ड नंबर या UPI पिन नहीं माँगते।</p>
+<p>विज्ञापन दिखने पर Google Mobile Ads (AdMob) पहचानकर्ता, IP पता, डिवाइस की जानकारी और विज्ञापन पर आपकी गतिविधि का उपयोग कर सकता है। Google Play Integrity ऐप और डिवाइस की जाँच में मदद करता है। साइन-इन, समस्या निवारण और दुरुपयोग रोकने के लिए सत्र की जानकारी, तकनीकी लॉग और एडमिन की गतिविधि के रिकॉर्ड इस्तेमाल होते हैं। हम निजी जानकारी या सर्वे रिकॉर्ड बेचते या किराए पर नहीं देते।</p>
+<h2>वीडियो, सूचनाएँ और तकनीकी जानकारी</h2>
+<p>ट्यूटोरियल YouTube से चलते हैं। थंबनेल या प्लेयर लोड होने पर Google को नेटवर्क और डिवाइस की जानकारी मिल सकती है। वीडियो फिर से चलाने और सुधारने के लिए भूमित्र भाषा, वीडियो आईडी, कहाँ तक देखा, पूरा हुआ या नहीं, स्वागत संदेश का विकल्प, पिछली स्क्रीन, सत्र आईडी, प्लेटफ़ॉर्म और त्रुटि का प्रकार रख सकता है।</p>
+<p>Firebase Cloud Messaging सूचनाओं के लिए डिवाइस टोकन इस्तेमाल करता है। सूचना पढ़ी गई या नहीं, यह दर्ज हो सकता है। Firebase Analytics और Crashlytics ऐप की गतिविधियों, डिवाइस पहचानकर्ताओं, डिवाइस के विवरण और क्रैश रिपोर्ट से समस्याएँ समझने में मदद करते हैं। <a href="https://policies.google.com/privacy">Google</a>, <a href="https://firebase.google.com/support/privacy">Firebase</a> और <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap</a> की नीतियाँ देखें।</p>
+<h2>डेटा कितने समय रहता है और आपके विकल्प</h2>
+<p>खाता चलाने के लिए खाते और सिंक की गई माप के रिकॉर्ड रखे जाते हैं। एक प्लॉट हटाने पर वह सूची से हटता है, लेकिन बहाली का रिकॉर्ड रह सकता है। लाइव कमरे की स्थिति अस्थायी है। सेव किए गए प्लॉट अलग रहते हैं। खाता मिटाने पर मुख्य डेटाबेस से खाता और संबंधित माप हटते हैं। कुछ इतिहास, कैश, लॉग और बैकअप बच सकते हैं। <a href="../account-deletion/">डेटा हटाने की प्रक्रिया और अनुरोध के तरीके देखें।</a></p>
+<p>फ़ोन की सेटिंग्स में लोकेशन, कैमरा और सूचनाओं की अनुमति बदलें। अनुमति बंद करने से संबंधित सुविधा सीमित हो सकती है। प्रोफ़ाइल में बदलाव करें या जानकारी की प्रति, सुधार, विलोपन, सहमति वापस लेने, नामांकन या शिकायत की समीक्षा के लिए हमसे संपर्क करें। जहाँ लागू हो, संबंधित प्राधिकरण से भी संपर्क कर सकते हैं।</p>
+<p>भूमित्र वयस्कों के लिए है। हम जानबूझकर बच्चों का डेटा एकत्र नहीं करते या उन्हें लक्षित विज्ञापन नहीं दिखाते। यदि किसी बच्चे ने जानकारी दी है तो अभिभावक उसे हटवाने के लिए संपर्क करें। नीति में बदलाव इसी पेज पर दिए जाएँगे।</p><h2>सहायता और शिकायत</h2>
+<p>सहायता के लिए <a href="mailto:support@kyvronix.com">support@kyvronix.com</a> पर लिखें। गोपनीयता से जुड़ी शिकायत के लिए Kyvronix Technologies के शिकायत अधिकारी अंकित राज से <a href="mailto:grievance@kyvronix.com">grievance@kyvronix.com</a> या <a href="tel:+918851587898">+91 8851587898</a> पर संपर्क करें।</p>
+<p>300, बंद अब्दुलहाईपुर, हसायन, हाथरस, उत्तर प्रदेश, भारत 204212। हमारा लक्ष्य 48 घंटे में अनुरोध की पावती देना और 30 दिनों में समाधान करना है। हमें खाते का स्वामित्व सत्यापित करना पड़ सकता है।</p></div>
     <footer>
         <p>&copy; 2026 BhuMitra &bull; Developed by Kyvronix Technologies &bull; All Rights Reserved.</p>
         <p><a href="../account-deletion/" style="color: var(--primary); font-weight: 600;">Account & Data Deletion Portal</a> | <a href="../../" style="color: var(--primary); font-weight: 600;">All Apps Legal Hub</a></p>
@@ -530,6 +271,8 @@
 
 <script>
     function switchLanguage(lang) {
+        document.documentElement.lang = lang;
+        document.querySelectorAll('.lang-btn').forEach((b,i) => b.setAttribute('aria-pressed', String(i === (lang === 'hi' ? 1 : 0))));
         const enContent = document.getElementById('content-en');
         const hiContent = document.getElementById('content-hi');
         const buttons = document.querySelectorAll('.lang-btn');
@@ -538,18 +281,19 @@
             enContent.style.display = 'none';
             hiContent.style.display = 'block';
             document.getElementById('title').innerText = 'BhuMitra – गोपनीयता नीति एवं डेटा नोटिस';
-            document.getElementById('meta-date').innerHTML = '<strong>प्रभावी तिथि:</strong> अक्टूबर 2026 | <strong>संस्करण:</strong> 2.2 (DPDP अधिनियम अनुरूप)';
+            document.getElementById('meta-date').innerHTML = '<strong>अपडेट:</strong> 24 दिसंबर 2026';
             buttons[0].classList.remove('active');
             buttons[1].classList.add('active');
         } else {
             enContent.style.display = 'block';
             hiContent.style.display = 'none';
             document.getElementById('title').innerText = 'BhuMitra – Privacy Policy & Data Notice';
-            document.getElementById('meta-date').innerHTML = '<strong>Effective Date:</strong> October 2026 | <strong>Version:</strong> 2.2 (DPDP Act Aligned)';
+            document.getElementById('meta-date').innerHTML = '<strong>Updated:</strong> 24 December 2026';
             buttons[0].classList.add('active');
             buttons[1].classList.remove('active');
         }
     }
+    switchLanguage(new URLSearchParams(location.search).get('lang') === 'hi' ? 'hi' : 'en');
 </script>
 
 </body>
