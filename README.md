@@ -20,6 +20,10 @@ Legal and privacy resources for the PhoneGuard application.
 Legal and privacy resources for the Bhumitra application.
 
 - [Privacy Policy](./Bhumitra/privacy-policy/)
+- [Terms of Service](./Bhumitra/terms-of-service/)
+- [Measurement Accuracy & Legal Disclaimer](./Bhumitra/disclaimer/)
+- [User Safety & Acceptable Use Policy](./Bhumitra/safety-and-use/)
+- [Subscription, Billing & Refund Policy](./Bhumitra/refund-and-billing/)
 - [Account & Data Deletion](./Bhumitra/account-deletion/)
 
 ## GitHub Pages
